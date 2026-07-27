@@ -88,7 +88,7 @@ public:
         {
             system("cls");
 
-            _DrawHeader("\tUpdate Currency Screen");
+            _DrawHeader("CurrencyCalculatorScreen");
 
             clsCurrency CurrencyFrom = _GetCurrency("\nPlease Enter Currency1 Code: ");
             clsCurrency CurrencyTo = _GetCurrency("\nPlease Enter Currency2 Code: ");
